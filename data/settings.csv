@@ -1,12 +1,12 @@
-key,value
-course_name,Product Manager PRO
-course_subtitle,"Відповіді на часті запитання про навчання, оплату, сертифікат і доступ до матеріалів курсу."
-subbrand,faq
-tags,"онлайн-курс, 4 місяці, junior-middle"
-accent,#4BD86A
-site_url,https://robotdreams.cc
-site_label,robotdreams.cc
-contact_title,Не знайшли відповідь?
-contact_text,"Напишіть у підтримку — відповімо в робочий час."
-contact_label,Написати в підтримку
-contact_url,https://robotdreams.cc
+"key","value"
+"course_name","AI Governance на практиці"
+"course_subtitle","Відповіді на часті запитання про навчання на курсі"
+"subbrand","faq"
+"tags","онлайн-курс, 13 занять, middle"
+"accent","#4BD86A"
+"site_url","https://robotdreams.cc/uk/course/ai-governance-na-praktici"
+"site_label","Лектор Артем Бовтюх — Senior IT Security Engineer у MacPaw"
+"contact_title","Не знайшли відповідь?"
+"contact_text","Поставте запитання в чаті курсу в Slack — лектор і команда курсу допоможуть."
+"contact_label","Написати в чат курсу"
+"contact_url",""
